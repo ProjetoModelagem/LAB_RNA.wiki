@@ -1,8 +1,8 @@
 1 - Suba os arquivos TESTES no Colab com o comando abaixo:
-
+```python
 from google.colab import files
 uploaded = files.upload()
-
+```
 
 2 - Rode o comando principal:
 ``` python
