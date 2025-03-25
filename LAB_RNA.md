@@ -108,3 +108,7 @@ plt.tight_layout(rect=[0, 0, 1, 0.97])
 plt.show()
 
 ```
+
+Resultados:
+
+![image](https://github.com/user-attachments/assets/9c88bd66-b689-4f41-8525-68cc0a9381d7)
