@@ -5,7 +5,7 @@ uploaded = files.upload()
 
 
 2 - Rode o comando principal:
-
+''' python
 import numpy as np
 import matplotlib.pyplot as plt
 from sklearn.neural_network import MLPRegressor
@@ -107,3 +107,4 @@ for idx, (test_name, data) in enumerate(best_predictions.items()):
 plt.tight_layout(rect=[0, 0, 1, 0.97])
 plt.show()
 
+'''
